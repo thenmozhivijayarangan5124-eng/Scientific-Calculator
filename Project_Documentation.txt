@@ -1,0 +1,29 @@
+ Scientific Calculator – Project Documentation
+
+ 1. Project Overview
+
+The Scientific Calculator is a Java-based console application that performs basic arithmetic and scientific mathematical operations.
+
+ 2. Technologies Used
+- Java
+- Eclipse IDE
+- Scanner Class
+- Math Class
+
+3. Features
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Square Root
+- Power
+- Sine
+- Cosine
+- Tangent
+- Logarithm
+
+ 4. Project File
+- ScientificCalculator.java
+
+ 5. Conclusion
+This project demonstrates the use of Java programming concepts, switch statements, loops, user input and mathematical functions.
